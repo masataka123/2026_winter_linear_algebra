@@ -167,7 +167,7 @@
 - 第6回 (2026/11/18) 演習1回目 [演習1回目問題](https://masataka123.github.io/2026_winter_linear_algebra/material/線形代数演習1_20261118_問題.pdf) [演習1回目解答](https://masataka123.github.io/2026_winter_linear_algebra/material/線形代数演習1_20261118_解答.pdf)
 -  (2026/11/25) 休講 
 - 第7回 (2026/12/02) [第6回授業板書](https://masataka123.github.io/2026_winter_linear_algebra/material/6_授業板書.pdf)
-- 第8回 (2026/12/09)
+- 第8回 (2026/12/09) [第7回授業板書](https://masataka123.github.io/2026_winter_linear_algebra/material/7_授業板書.pdf)
 - 第9回 (2026/12/16)
 - 第10回 (2026/12/23)
 - (2027/01/06) 休講 
